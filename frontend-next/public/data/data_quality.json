@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T02:32:12Z",
+  "generated_at": "2026-11-29T01:06:02Z",
   "schema_version": "idol-data-quality-v1",
   "summary": {
     "member_total": 500,
@@ -13,7 +13,7 @@
     "twitter": 0.31,
     "threads": 0.0,
     "photo_url": 0.946,
-    "group": 0.918,
+    "group": 0.916,
     "last_social_signal_at": 0.274,
     "seo_ready_profile": 0.93,
     "missing_core_examples": [
@@ -24,14 +24,15 @@
       "台湾人の永琳",
       "桜音みゆぃ♪",
       "桃月夢娜",
+      "羽川ぴよ",
       "悠人☆",
       "OMOCHIおもち",
       "花葉",
       "輝月毬可",
-      "森乃みう",
       "AMA",
       "aka Collection",
       "天川未來",
+      "森乃みう",
       "悠洛 YoLo",
       "米粒R ミリア",
       "月海 晴",
@@ -40,8 +41,7 @@
       "ゆめyume",
       "八尋",
       "失溫少女_suya",
-      "月見はりゅみ",
-      "Koharu"
+      "月見はりゅみ"
     ]
   },
   "group_coverage": {
@@ -54,8 +54,8 @@
     "seo_ready_profile": 0.907,
     "missing_core_examples": [
       "少女ガチャポン",
-      "未完成プロローグ",
       "琉璃花𝐑𝐔𝐑𝐈𝐊𝐀",
+      "未完成プロローグ",
       "Pure makeR",
       "天国地獄",
       "Happy Holiday!!",
@@ -64,8 +64,8 @@
       "xEnomoRph",
       "Immerse",
       "AXIA",
-      "花咲＊Chloris",
       "♡xDoLL",
+      "花咲＊Chloris",
       "幻波SYNC",
       "幻色プリンセス",
       "MORINAGA",
@@ -77,7 +77,7 @@
       "魔藥商會\"21-ᴘᴏxxɪᴏɴ",
       "i<3",
       "運命*ルーレット",
-      "原色⭐︎ふぁんたじー"
+      "魔法♡ドリーム"
     ]
   },
   "known_gaps": [
