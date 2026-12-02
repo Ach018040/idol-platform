@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-01T09:18:48Z",
+  "generated_at": "2026-12-02T15:59:42Z",
   "schema_version": "idol-data-quality-v1",
   "summary": {
     "member_total": 500,
-    "group_total": 118,
+    "group_total": 119,
     "current_maturity": "L1",
     "largest_gap": "real_social_activity_and_event_discovery"
   },
@@ -13,10 +13,11 @@
     "twitter": 0.31,
     "threads": 0.0,
     "photo_url": 0.946,
-    "group": 0.918,
+    "group": 0.92,
     "last_social_signal_at": 0.272,
     "seo_ready_profile": 0.93,
     "missing_core_examples": [
+      "aka collection",
       "結城朋子",
       "Mai舞 小喵喵不講舞德",
       "しか",
@@ -28,16 +29,15 @@
       "OMOCHIおもち",
       "花葉",
       "輝月毬可",
-      "羽川ぴよ",
       "AMA",
-      "aka Collection",
       "天川未來",
       "悠洛 YoLo",
       "米粒R ミリア",
       "月海 晴",
+      "羽川ぴよ",
       "氧氣みどり",
-      "森乃みう",
       "ゆめyume",
+      "森乃みう",
       "八尋",
       "失溫少女_suya",
       "月見はりゅみ",
@@ -45,13 +45,13 @@
     ]
   },
   "group_coverage": {
-    "instagram": 0.907,
-    "facebook": 0.814,
-    "twitter": 0.246,
-    "youtube": 0.5,
+    "instagram": 0.908,
+    "facebook": 0.807,
+    "twitter": 0.244,
+    "youtube": 0.496,
     "member_names": 0.983,
     "last_group_snapshot_at": 1.0,
-    "seo_ready_profile": 0.907,
+    "seo_ready_profile": 0.908,
     "missing_core_examples": [
       "少女ガチャポン",
       "琉璃花𝐑𝐔𝐑𝐈𝐊𝐀",
@@ -72,12 +72,12 @@
       "花びラブ",
       "未灯＊ミラクル",
       "無我夢中",
+      "ZETTA",
       "Nevaris",
-      "冥恋セレナーデ",
       "魔藥商會\"21-ᴘᴏxxɪᴏɴ",
+      "冥恋セレナーデ",
       "i<3",
-      "運命*ルーレット",
-      "𝗥𝗔𝗕𝗕𝗶𝗧 & 𝗕𝗘𝗔𝗥"
+      "運命*ルーレット"
     ]
   },
   "known_gaps": [
