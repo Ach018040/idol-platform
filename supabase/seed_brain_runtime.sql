@@ -3,14 +3,14 @@ insert into brain_pages (slug, type, title, compiled_truth, timeline_md, tags, f
 values (
   'reports/weekly-market-digest',
   'source',
-  'Weekly Market Digest 2026-12-02T15:59:42Z',
-  'Weekly idol market digest generated on 2026-12-02T15:59:42Z. Top group: 木苺FRUCTOSE. Top member: 伊波花怜. Market temperature: 61.5. Rising stars: 羽黒凛香, みゆき, Nya, 真白 レモン, AKANE. Heat drop watch: none.',
-  '- 2026-12-02T15:59:42Z: weekly market digest generated
-- Highlight top group: 木苺FRUCTOSE
-- Highlight top member: 伊波花怜
-- Rising stars: 羽黒凛香, みゆき, Nya, 真白 レモン, AKANE',
+  'Weekly Market Digest 2026-12-03T20:28:20Z',
+  'Weekly idol market digest generated on 2026-12-03T20:28:20Z. Top group: 時空Astria. Top member: 霧宮蒼生. Market temperature: 61.6. Rising stars: ヰ湛詩, みゆき, 真白 レモン, Nya, AKANE. Heat drop watch: none.',
+  '- 2026-12-03T20:28:20Z: weekly market digest generated
+- Highlight top group: 時空Astria
+- Highlight top member: 霧宮蒼生
+- Rising stars: ヰ湛詩, みゆき, 真白 レモン, Nya, AKANE',
   array['idol-platform','weekly-digest','ai-insights','secbrain'],
-  '{"generated_at": "2026-12-02T15:59:42Z", "top_group": "木苺FRUCTOSE", "top_member": "伊波花怜", "market_temperature": "61.5", "rising_stars": ["羽黒凛香", "みゆき", "Nya", "真白 レモン", "AKANE"], "heat_drop": []}'::jsonb
+  '{"generated_at": "2026-12-03T20:28:20Z", "top_group": "時空Astria", "top_member": "霧宮蒼生", "market_temperature": "61.6", "rising_stars": ["ヰ湛詩", "みゆき", "真白 レモン", "Nya", "AKANE"], "heat_drop": []}'::jsonb
 )
 on conflict (slug) do update set
   title = excluded.title,
@@ -23,9 +23,9 @@ on conflict (slug) do update set
 insert into brain_timeline_entries (page_slug, entry_date, summary, detail, source)
 values (
   'reports/weekly-market-digest',
-  '2026-12-02T15:59:42Z',
-  'Weekly digest refreshed: 2026-12-02T15:59:42Z',
-  'Weekly idol market digest generated on 2026-12-02T15:59:42Z. Top group: 木苺FRUCTOSE. Top member: 伊波花怜. Market temperature: 61.5. Rising stars: 羽黒凛香, みゆき, Nya, 真白 レモン, AKANE. Heat drop watch: none.',
+  '2026-12-03T20:28:20Z',
+  'Weekly digest refreshed: 2026-12-03T20:28:20Z',
+  'Weekly idol market digest generated on 2026-12-03T20:28:20Z. Top group: 時空Astria. Top member: 霧宮蒼生. Market temperature: 61.6. Rising stars: ヰ湛詩, みゆき, 真白 レモン, Nya, AKANE. Heat drop watch: none.',
   'pipeline/sync_brain.py'
 )
 on conflict do nothing;
