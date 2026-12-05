@@ -3,14 +3,14 @@ insert into brain_pages (slug, type, title, compiled_truth, timeline_md, tags, f
 values (
   'reports/weekly-market-digest',
   'source',
-  'Weekly Market Digest 2026-12-03T20:28:20Z',
-  'Weekly idol market digest generated on 2026-12-03T20:28:20Z. Top group: 時空Astria. Top member: 霧宮蒼生. Market temperature: 61.6. Rising stars: ヰ湛詩, みゆき, 真白 レモン, Nya, AKANE. Heat drop watch: none.',
-  '- 2026-12-03T20:28:20Z: weekly market digest generated
-- Highlight top group: 時空Astria
-- Highlight top member: 霧宮蒼生
-- Rising stars: ヰ湛詩, みゆき, 真白 レモン, Nya, AKANE',
+  'Weekly Market Digest 2026-12-05T02:20:59Z',
+  'Weekly idol market digest generated on 2026-12-05T02:20:59Z. Top group: 悪戯ピエロ. Top member: 真髄クロエ. Market temperature: 61.6. Rising stars: 瀧日灯璃, 雛菜 Hina, 雪薇 Yukibi, AKANE, 眠森りん. Heat drop watch: none.',
+  '- 2026-12-05T02:20:59Z: weekly market digest generated
+- Highlight top group: 悪戯ピエロ
+- Highlight top member: 真髄クロエ
+- Rising stars: 瀧日灯璃, 雛菜 Hina, 雪薇 Yukibi, AKANE, 眠森りん',
   array['idol-platform','weekly-digest','ai-insights','secbrain'],
-  '{"generated_at": "2026-12-03T20:28:20Z", "top_group": "時空Astria", "top_member": "霧宮蒼生", "market_temperature": "61.6", "rising_stars": ["ヰ湛詩", "みゆき", "真白 レモン", "Nya", "AKANE"], "heat_drop": []}'::jsonb
+  '{"generated_at": "2026-12-05T02:20:59Z", "top_group": "悪戯ピエロ", "top_member": "真髄クロエ", "market_temperature": "61.6", "rising_stars": ["瀧日灯璃", "雛菜 Hina", "雪薇 Yukibi", "AKANE", "眠森りん"], "heat_drop": []}'::jsonb
 )
 on conflict (slug) do update set
   title = excluded.title,
@@ -23,9 +23,9 @@ on conflict (slug) do update set
 insert into brain_timeline_entries (page_slug, entry_date, summary, detail, source)
 values (
   'reports/weekly-market-digest',
-  '2026-12-03T20:28:20Z',
-  'Weekly digest refreshed: 2026-12-03T20:28:20Z',
-  'Weekly idol market digest generated on 2026-12-03T20:28:20Z. Top group: 時空Astria. Top member: 霧宮蒼生. Market temperature: 61.6. Rising stars: ヰ湛詩, みゆき, 真白 レモン, Nya, AKANE. Heat drop watch: none.',
+  '2026-12-05T02:20:59Z',
+  'Weekly digest refreshed: 2026-12-05T02:20:59Z',
+  'Weekly idol market digest generated on 2026-12-05T02:20:59Z. Top group: 悪戯ピエロ. Top member: 真髄クロエ. Market temperature: 61.6. Rising stars: 瀧日灯璃, 雛菜 Hina, 雪薇 Yukibi, AKANE, 眠森りん. Heat drop watch: none.',
   'pipeline/sync_brain.py'
 )
 on conflict do nothing;

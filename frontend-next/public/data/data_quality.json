@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T20:28:21Z",
+  "generated_at": "2026-12-05T02:20:59Z",
   "schema_version": "idol-data-quality-v1",
   "summary": {
     "member_total": 500,
@@ -18,13 +18,15 @@
     "seo_ready_profile": 0.93,
     "missing_core_examples": [
       "結城朋子",
-      "aka collection",
       "Mai舞 小喵喵不講舞德",
       "しか",
+      "aka collection",
       "Key a.k.a SOXI",
       "台湾人の永琳",
       "桜音みゆぃ♪",
       "桃月夢娜",
+      "羽川ぴよ",
+      "森乃みう",
       "悠人☆",
       "OMOCHIおもち",
       "花葉",
@@ -35,11 +37,9 @@
       "月海 晴",
       "米粒R ミリア",
       "氧氣みどり",
-      "羽川ぴよ",
       "ゆめyume",
       "八尋",
       "失溫少女_suya",
-      "森乃みう",
       "月見はりゅみ",
       "Koharu"
     ]
