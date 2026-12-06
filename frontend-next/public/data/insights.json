@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-05T02:20:59Z",
-  "market_temperature": 61.6,
-  "market_temperature_v2": 61.6,
+  "generated_at": "2026-12-06T01:33:15Z",
+  "market_temperature": 61.7,
+  "market_temperature_v2": 61.7,
   "active_groups": 117,
   "formula_version": "v3-seo-discoverability",
   "data_coverage": {
@@ -16,28 +16,28 @@
   },
   "weekly_highlights": {
     "top_group": "悪戯ピエロ",
-    "social_king": "真髄クロエ",
-    "social_focus": "真髄クロエ",
-    "market_temperature": 61.6
+    "social_king": "姫野あいる",
+    "social_focus": "姫野あいる",
+    "market_temperature": 61.7
   },
   "rising_stars": [
+    "真白 レモン",
     "瀧日灯璃",
     "雛菜 Hina",
     "雪薇 Yukibi",
-    "AKANE",
-    "眠森りん"
+    "AKANE"
   ],
   "heat_drop": [],
   "top_members": [
+    "姫野あいる",
+    "鬼塚湊",
+    "天国せいや",
+    "骼実百瀬",
     "真髄クロエ",
-    "天国 せいや",
-    "鬼塚 湊",
     "霧宮蒼生",
     "伊波花怜",
     "花京院ゆあ",
     "天琴 ドウナ",
-    "優芽 Yuume",
-    "魂音ちよ",
-    "天唯陽奈"
+    "優芽 Yuume"
   ]
 }
