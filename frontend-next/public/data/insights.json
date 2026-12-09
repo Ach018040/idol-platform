@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T06:41:44Z",
+  "generated_at": "2026-12-09T04:37:22Z",
   "market_temperature": 61.8,
   "market_temperature_v2": 61.8,
   "active_groups": 117,
@@ -16,19 +16,21 @@
   },
   "weekly_highlights": {
     "top_group": "悪戯ピエロ",
-    "social_king": "姫路芙羽奈",
-    "social_focus": "姫路芙羽奈",
+    "social_king": "花瀬未桜",
+    "social_focus": "花瀬未桜",
     "market_temperature": 61.8
   },
   "rising_stars": [
+    "二十一願楽",
     "みゆき",
     "Nya",
-    "真白 レモン",
     "瀧日灯璃",
     "雛菜 Hina"
   ],
   "heat_drop": [],
   "top_members": [
+    "花瀬未桜",
+    "稲妻莉央",
     "姫路芙羽奈",
     "Chloe",
     "姫野あいる",
@@ -36,8 +38,6 @@
     "天国せいや",
     "骼実百瀬",
     "真髄クロエ",
-    "霧宮蒼生",
-    "伊波花怜",
-    "花京院ゆあ"
+    "霧宮蒼生"
   ]
 }

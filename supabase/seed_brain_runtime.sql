@@ -3,14 +3,14 @@ insert into brain_pages (slug, type, title, compiled_truth, timeline_md, tags, f
 values (
   'reports/weekly-market-digest',
   'source',
-  'Weekly Market Digest 2026-12-08T06:41:44Z',
-  'Weekly idol market digest generated on 2026-12-08T06:41:44Z. Top group: 悪戯ピエロ. Top member: 姫路芙羽奈. Market temperature: 61.8. Rising stars: みゆき, Nya, 真白 レモン, 瀧日灯璃, 雛菜 Hina. Heat drop watch: none.',
-  '- 2026-12-08T06:41:44Z: weekly market digest generated
+  'Weekly Market Digest 2026-12-09T04:37:22Z',
+  'Weekly idol market digest generated on 2026-12-09T04:37:22Z. Top group: 悪戯ピエロ. Top member: 花瀬未桜. Market temperature: 61.8. Rising stars: 二十一願楽, みゆき, Nya, 瀧日灯璃, 雛菜 Hina. Heat drop watch: none.',
+  '- 2026-12-09T04:37:22Z: weekly market digest generated
 - Highlight top group: 悪戯ピエロ
-- Highlight top member: 姫路芙羽奈
-- Rising stars: みゆき, Nya, 真白 レモン, 瀧日灯璃, 雛菜 Hina',
+- Highlight top member: 花瀬未桜
+- Rising stars: 二十一願楽, みゆき, Nya, 瀧日灯璃, 雛菜 Hina',
   array['idol-platform','weekly-digest','ai-insights','secbrain'],
-  '{"generated_at": "2026-12-08T06:41:44Z", "top_group": "悪戯ピエロ", "top_member": "姫路芙羽奈", "market_temperature": "61.8", "rising_stars": ["みゆき", "Nya", "真白 レモン", "瀧日灯璃", "雛菜 Hina"], "heat_drop": []}'::jsonb
+  '{"generated_at": "2026-12-09T04:37:22Z", "top_group": "悪戯ピエロ", "top_member": "花瀬未桜", "market_temperature": "61.8", "rising_stars": ["二十一願楽", "みゆき", "Nya", "瀧日灯璃", "雛菜 Hina"], "heat_drop": []}'::jsonb
 )
 on conflict (slug) do update set
   title = excluded.title,
@@ -23,9 +23,9 @@ on conflict (slug) do update set
 insert into brain_timeline_entries (page_slug, entry_date, summary, detail, source)
 values (
   'reports/weekly-market-digest',
-  '2026-12-08T06:41:44Z',
-  'Weekly digest refreshed: 2026-12-08T06:41:44Z',
-  'Weekly idol market digest generated on 2026-12-08T06:41:44Z. Top group: 悪戯ピエロ. Top member: 姫路芙羽奈. Market temperature: 61.8. Rising stars: みゆき, Nya, 真白 レモン, 瀧日灯璃, 雛菜 Hina. Heat drop watch: none.',
+  '2026-12-09T04:37:22Z',
+  'Weekly digest refreshed: 2026-12-09T04:37:22Z',
+  'Weekly idol market digest generated on 2026-12-09T04:37:22Z. Top group: 悪戯ピエロ. Top member: 花瀬未桜. Market temperature: 61.8. Rising stars: 二十一願楽, みゆき, Nya, 瀧日灯璃, 雛菜 Hina. Heat drop watch: none.',
   'pipeline/sync_brain.py'
 )
 on conflict do nothing;
