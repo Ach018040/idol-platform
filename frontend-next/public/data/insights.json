@@ -1,43 +1,43 @@
 {
-  "generated_at": "2026-12-09T04:37:22Z",
-  "market_temperature": 61.8,
-  "market_temperature_v2": 61.8,
-  "active_groups": 117,
+  "generated_at": "2026-12-10T08:46:02Z",
+  "market_temperature": 63.4,
+  "market_temperature_v2": 63.4,
+  "active_groups": 116,
   "formula_version": "v3-seo-discoverability",
   "data_coverage": {
-    "instagram": 0.93,
-    "x": 0.31,
+    "instagram": 0.87,
+    "x": 0.3,
     "threads": 0.0,
-    "social_post_dates": 0.27,
-    "seo_ready_profiles": 0.88,
+    "social_post_dates": 0.25,
+    "seo_ready_profiles": 0.85,
     "audience_insights": 0.0,
     "commercial_insights": 0.0,
     "views": 0.0
   },
   "weekly_highlights": {
     "top_group": "悪戯ピエロ",
-    "social_king": "花瀬未桜",
-    "social_focus": "花瀬未桜",
-    "market_temperature": 61.8
+    "social_king": "霧宮蒼生",
+    "social_focus": "霧宮蒼生",
+    "market_temperature": 63.4
   },
   "rising_stars": [
-    "二十一願楽",
-    "みゆき",
-    "Nya",
-    "瀧日灯璃",
-    "雛菜 Hina"
+    "蛛々辻",
+    "せいら",
+    "いのり",
+    "浅井りま",
+    "捏捏"
   ],
   "heat_drop": [],
   "top_members": [
-    "花瀬未桜",
+    "霧宮蒼生",
     "稲妻莉央",
-    "姫路芙羽奈",
-    "Chloe",
-    "姫野あいる",
-    "鬼塚湊",
-    "天国せいや",
+    "矢吹幽",
+    "追良瀬 桃",
+    "天乃絵空",
+    "桜野杏理",
+    "兎實ふぃん",
+    "羽咲やわら",
     "骼実百瀬",
-    "真髄クロエ",
-    "霧宮蒼生"
+    "栗羽黎奈"
   ]
 }

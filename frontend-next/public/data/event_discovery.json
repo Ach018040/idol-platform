@@ -1,28 +1,7 @@
 {
-  "generated_at": "2026-12-09T04:37:23Z",
+  "generated_at": "2026-12-10T08:46:03Z",
   "schema_version": "event-discovery-v1",
   "events": [
-    {
-      "source_id": "idolinfohub",
-      "source_name": "Idol Info Hub Events",
-      "source_url": "https://idolinfohub.com/events",
-      "title": "MINI MAH 20261208",
-      "starts_at": "2026-12-08T00:00:00+08:00",
-      "ends_at": null,
-      "timezone": "Asia/Taipei",
-      "venue_name": "",
-      "venue_address": "",
-      "city": "",
-      "group_names": [],
-      "member_names": [],
-      "ticket_url": "https://idolinfohub.com/events/mini-mah-20261208",
-      "detail_url": "https://idolinfohub.com/events/mini-mah-20261208",
-      "image_url": null,
-      "raw_text": "MINI MAH 20261208 — 2026-12-08",
-      "scraped_at": "2026-12-09T04:37:23Z",
-      "confidence": 0.65,
-      "extraction_method": "scrapling"
-    },
     {
       "source_id": "idolinfohub",
       "source_name": "Idol Info Hub Events",
@@ -40,7 +19,7 @@
       "detail_url": "https://idolinfohub.com/events/musicgear-tw-lightning-dance-vol2-20261210",
       "image_url": null,
       "raw_text": "MUSiC GEAR presents - LiGHTNiNG DANCE Vol. 2 — 2026-12-10",
-      "scraped_at": "2026-12-09T04:37:23Z",
+      "scraped_at": "2026-12-10T08:46:03Z",
       "confidence": 0.65,
       "extraction_method": "scrapling"
     },
@@ -61,7 +40,7 @@
       "detail_url": "https://idolinfohub.com/events/magic-idol-project-orchestra-tokyo-x-jiemei-20261211",
       "image_url": null,
       "raw_text": "THE ORCHESTRA TOKYO x ジエメイ 2MANLIVE in TAIWAN — 2026-12-11",
-      "scraped_at": "2026-12-09T04:37:23Z",
+      "scraped_at": "2026-12-10T08:46:03Z",
       "confidence": 0.65,
       "extraction_method": "scrapling"
     },
@@ -82,7 +61,7 @@
       "detail_url": "https://idolinfohub.com/events/chiau-debut-20261211",
       "image_url": null,
       "raw_text": "巧物初登 — 2026-12-11",
-      "scraped_at": "2026-12-09T04:37:23Z",
+      "scraped_at": "2026-12-10T08:46:03Z",
       "confidence": 0.65,
       "extraction_method": "scrapling"
     },
@@ -103,7 +82,7 @@
       "detail_url": "https://idolinfohub.com/events/magic-idol-festival-2026-final-day1-20261212",
       "image_url": null,
       "raw_text": "MAGIC IDOL FESTIVAL 2026 FINAL DAY1 — 2026-12-12",
-      "scraped_at": "2026-12-09T04:37:23Z",
+      "scraped_at": "2026-12-10T08:46:03Z",
       "confidence": 0.65,
       "extraction_method": "scrapling"
     },
@@ -124,7 +103,7 @@
       "detail_url": "https://idolinfohub.com/events/magic-idol-festival-2026-final-day2-20261213",
       "image_url": null,
       "raw_text": "MAGIC IDOL FESTIVAL 2026 FINAL DAY2 — 2026-12-13",
-      "scraped_at": "2026-12-09T04:37:23Z",
+      "scraped_at": "2026-12-10T08:46:03Z",
       "confidence": 0.65,
       "extraction_method": "scrapling"
     },
@@ -147,7 +126,7 @@
       "detail_url": "https://idolinfohub.com/events/magic-idol-project-genjuu-lovelive-20261214",
       "image_url": null,
       "raw_text": "幻獣不定期公演｜これが私たちのラブライブ！ — 2026-12-14",
-      "scraped_at": "2026-12-09T04:37:23Z",
+      "scraped_at": "2026-12-10T08:46:03Z",
       "confidence": 0.85,
       "extraction_method": "scrapling"
     },
@@ -168,7 +147,7 @@
       "detail_url": "https://idolinfohub.com/events/funfull-fun-fare-vol3-20261218",
       "image_url": null,
       "raw_text": "FUN-FARE！Vol.3 — 2026-12-18",
-      "scraped_at": "2026-12-09T04:37:23Z",
+      "scraped_at": "2026-12-10T08:46:03Z",
       "confidence": 0.65,
       "extraction_method": "scrapling"
     },
@@ -189,7 +168,7 @@
       "detail_url": "https://idolinfohub.com/events/funfull-future-cider-asia-tour-chapter3-20261220",
       "image_url": null,
       "raw_text": "フューチャーサイダー 日本・亞洲巡迴【Chapter 3】台灣 — 2026-12-20",
-      "scraped_at": "2026-12-09T04:37:23Z",
+      "scraped_at": "2026-12-10T08:46:03Z",
       "confidence": 0.65,
       "extraction_method": "scrapling"
     },
@@ -210,14 +189,14 @@
       "detail_url": "https://idolinfohub.com/events/magic-idol-project-shining-magic-countdown-party-20261231",
       "image_url": null,
       "raw_text": "SHINING MAGIC COUNTDOWN PARTY 2026-27 — 2026-12-31",
-      "scraped_at": "2026-12-09T04:37:23Z",
+      "scraped_at": "2026-12-10T08:46:03Z",
       "confidence": 0.65,
       "extraction_method": "scrapling"
     }
   ],
   "coverage": {
-    "events": 10,
-    "with_start_time": 10,
+    "events": 9,
+    "with_start_time": 9,
     "with_venue": 0,
     "with_group_match": 1
   }
