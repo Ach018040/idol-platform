@@ -3,14 +3,14 @@ insert into brain_pages (slug, type, title, compiled_truth, timeline_md, tags, f
 values (
   'reports/weekly-market-digest',
   'source',
-  'Weekly Market Digest 2026-12-10T08:46:02Z',
-  'Weekly idol market digest generated on 2026-12-10T08:46:02Z. Top group: 悪戯ピエロ. Top member: 霧宮蒼生. Market temperature: 63.4. Rising stars: 蛛々辻, せいら, いのり, 浅井りま, 捏捏. Heat drop watch: none.',
-  '- 2026-12-10T08:46:02Z: weekly market digest generated
+  'Weekly Market Digest 2026-12-11T10:01:46Z',
+  'Weekly idol market digest generated on 2026-12-11T10:01:46Z. Top group: 悪戯ピエロ. Top member: 天乃絵空. Market temperature: 63.3. Rising stars: 蛛々辻, せいら, いのり, 小浜ゆみな, 夢乃 漓雪. Heat drop watch: none.',
+  '- 2026-12-11T10:01:46Z: weekly market digest generated
 - Highlight top group: 悪戯ピエロ
-- Highlight top member: 霧宮蒼生
-- Rising stars: 蛛々辻, せいら, いのり, 浅井りま, 捏捏',
+- Highlight top member: 天乃絵空
+- Rising stars: 蛛々辻, せいら, いのり, 小浜ゆみな, 夢乃 漓雪',
   array['idol-platform','weekly-digest','ai-insights','secbrain'],
-  '{"generated_at": "2026-12-10T08:46:02Z", "top_group": "悪戯ピエロ", "top_member": "霧宮蒼生", "market_temperature": "63.4", "rising_stars": ["蛛々辻", "せいら", "いのり", "浅井りま", "捏捏"], "heat_drop": []}'::jsonb
+  '{"generated_at": "2026-12-11T10:01:46Z", "top_group": "悪戯ピエロ", "top_member": "天乃絵空", "market_temperature": "63.3", "rising_stars": ["蛛々辻", "せいら", "いのり", "小浜ゆみな", "夢乃 漓雪"], "heat_drop": []}'::jsonb
 )
 on conflict (slug) do update set
   title = excluded.title,
@@ -23,9 +23,9 @@ on conflict (slug) do update set
 insert into brain_timeline_entries (page_slug, entry_date, summary, detail, source)
 values (
   'reports/weekly-market-digest',
-  '2026-12-10T08:46:02Z',
-  'Weekly digest refreshed: 2026-12-10T08:46:02Z',
-  'Weekly idol market digest generated on 2026-12-10T08:46:02Z. Top group: 悪戯ピエロ. Top member: 霧宮蒼生. Market temperature: 63.4. Rising stars: 蛛々辻, せいら, いのり, 浅井りま, 捏捏. Heat drop watch: none.',
+  '2026-12-11T10:01:46Z',
+  'Weekly digest refreshed: 2026-12-11T10:01:46Z',
+  'Weekly idol market digest generated on 2026-12-11T10:01:46Z. Top group: 悪戯ピエロ. Top member: 天乃絵空. Market temperature: 63.3. Rising stars: 蛛々辻, せいら, いのり, 小浜ゆみな, 夢乃 漓雪. Heat drop watch: none.',
   'pipeline/sync_brain.py'
 )
 on conflict do nothing;
