@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T10:01:46Z",
-  "market_temperature": 63.3,
-  "market_temperature_v2": 63.3,
+  "generated_at": "2026-12-12T10:27:52Z",
+  "market_temperature": 63.1,
+  "market_temperature_v2": 63.1,
   "active_groups": 116,
   "formula_version": "v3-seo-discoverability",
   "data_coverage": {
@@ -18,26 +18,26 @@
     "top_group": "悪戯ピエロ",
     "social_king": "天乃絵空",
     "social_focus": "天乃絵空",
-    "market_temperature": 63.3
+    "market_temperature": 63.1
   },
   "rising_stars": [
-    "蛛々辻",
-    "せいら",
     "いのり",
+    "結城朋子",
     "小浜ゆみな",
-    "夢乃 漓雪"
+    "夢乃 漓雪",
+    "蛛々辻"
   ],
   "heat_drop": [],
   "top_members": [
     "天乃絵空",
     "霧宮蒼生",
-    "稲妻莉央",
-    "矢吹幽",
-    "追良瀬 桃",
-    "桜野杏理",
     "兎實ふぃん",
     "羽咲やわら",
     "骼実百瀬",
-    "栗羽黎奈"
+    "栗羽黎奈",
+    "天国せいや",
+    "鳳凰院レア",
+    "姫路芙羽奈",
+    "汐見ねおん"
   ]
 }
