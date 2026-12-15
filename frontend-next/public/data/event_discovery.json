@@ -1,30 +1,7 @@
 {
-  "generated_at": "2026-12-14T08:56:25Z",
+  "generated_at": "2026-12-15T14:56:19Z",
   "schema_version": "event-discovery-v1",
   "events": [
-    {
-      "source_id": "idolinfohub",
-      "source_name": "Idol Info Hub Events",
-      "source_url": "https://idolinfohub.com/events",
-      "title": "幻獣不定期公演｜これが私たちのラブライブ！",
-      "starts_at": "2026-12-14T00:00:00+08:00",
-      "ends_at": null,
-      "timezone": "Asia/Taipei",
-      "venue_name": "",
-      "venue_address": "",
-      "city": "",
-      "group_names": [
-        "幻獣"
-      ],
-      "member_names": [],
-      "ticket_url": "https://idolinfohub.com/events/magic-idol-project-genjuu-lovelive-20261214",
-      "detail_url": "https://idolinfohub.com/events/magic-idol-project-genjuu-lovelive-20261214",
-      "image_url": null,
-      "raw_text": "幻獣不定期公演｜これが私たちのラブライブ！ — 2026-12-14",
-      "scraped_at": "2026-12-14T08:56:25Z",
-      "confidence": 0.85,
-      "extraction_method": "scrapling"
-    },
     {
       "source_id": "idolinfohub",
       "source_name": "Idol Info Hub Events",
@@ -44,7 +21,7 @@
       "detail_url": "https://idolinfohub.com/events/floriseed-idol-project-luvrush-regular-vol6-20261216",
       "image_url": null,
       "raw_text": "LuvRush定期公演vol.6 — 2026-12-16",
-      "scraped_at": "2026-12-14T08:56:25Z",
+      "scraped_at": "2026-12-15T14:56:19Z",
       "confidence": 0.85,
       "extraction_method": "scrapling"
     },
@@ -65,7 +42,7 @@
       "detail_url": "https://idolinfohub.com/events/rs_rescene_project-hoshi-vol9-20261217",
       "image_url": null,
       "raw_text": "月詠繁星 Vol.9 — 2026-12-17",
-      "scraped_at": "2026-12-14T08:56:25Z",
+      "scraped_at": "2026-12-15T14:56:19Z",
       "confidence": 0.65,
       "extraction_method": "scrapling"
     },
@@ -86,7 +63,7 @@
       "detail_url": "https://idolinfohub.com/events/funfull-fun-fare-vol3-20261218",
       "image_url": null,
       "raw_text": "FUN-FARE！Vol.3 — 2026-12-18",
-      "scraped_at": "2026-12-14T08:56:25Z",
+      "scraped_at": "2026-12-15T14:56:19Z",
       "confidence": 0.65,
       "extraction_method": "scrapling"
     },
@@ -107,7 +84,7 @@
       "detail_url": "https://idolinfohub.com/events/magic-idol-project-wasuta-my-life-taiwan-20261219",
       "image_url": null,
       "raw_text": "WORLD TOUR 2026 「WASUTA is my life!!!!」台灣篇 — 2026-12-19",
-      "scraped_at": "2026-12-14T08:56:25Z",
+      "scraped_at": "2026-12-15T14:56:19Z",
       "confidence": 0.65,
       "extraction_method": "scrapling"
     },
@@ -128,7 +105,7 @@
       "detail_url": "https://idolinfohub.com/events/blood-art-sp-taipei-noon-20261219",
       "image_url": null,
       "raw_text": "鶴蘭音樂祭 BlooD&ArT SP 台北篇 — 2026-12-19",
-      "scraped_at": "2026-12-14T08:56:25Z",
+      "scraped_at": "2026-12-15T14:56:19Z",
       "confidence": 0.65,
       "extraction_method": "scrapling"
     },
@@ -149,8 +126,73 @@
       "detail_url": "https://idolinfohub.com/events/funfull-future-cider-asia-tour-chapter3-20261220",
       "image_url": null,
       "raw_text": "フューチャーサイダー 日本・亞洲巡迴【Chapter 3】台灣 — 2026-12-20",
-      "scraped_at": "2026-12-14T08:56:25Z",
+      "scraped_at": "2026-12-15T14:56:19Z",
       "confidence": 0.65,
+      "extraction_method": "scrapling"
+    },
+    {
+      "source_id": "idolinfohub",
+      "source_name": "Idol Info Hub Events",
+      "source_url": "https://idolinfohub.com/events",
+      "title": "MAH 20261220 NIGHT",
+      "starts_at": "2026-12-20T00:00:00+08:00",
+      "ends_at": null,
+      "timezone": "Asia/Taipei",
+      "venue_name": "",
+      "venue_address": "",
+      "city": "",
+      "group_names": [],
+      "member_names": [],
+      "ticket_url": "https://idolinfohub.com/events/mah-20261220",
+      "detail_url": "https://idolinfohub.com/events/mah-20261220",
+      "image_url": null,
+      "raw_text": "MAH 20261220 NIGHT — 2026-12-20",
+      "scraped_at": "2026-12-15T14:56:19Z",
+      "confidence": 0.65,
+      "extraction_method": "scrapling"
+    },
+    {
+      "source_id": "idolinfohub",
+      "source_name": "Idol Info Hub Events",
+      "source_url": "https://idolinfohub.com/events",
+      "title": "MAGIC IDOL PARTY VOL.41 SLEEPWEAR SP",
+      "starts_at": "2026-12-20T00:00:00+08:00",
+      "ends_at": null,
+      "timezone": "Asia/Taipei",
+      "venue_name": "",
+      "venue_address": "",
+      "city": "",
+      "group_names": [],
+      "member_names": [],
+      "ticket_url": "https://idolinfohub.com/events/magic-idol-project-party-vol41-20261220",
+      "detail_url": "https://idolinfohub.com/events/magic-idol-project-party-vol41-20261220",
+      "image_url": null,
+      "raw_text": "MAGIC IDOL PARTY VOL.41 SLEEPWEAR SP — 2026-12-20",
+      "scraped_at": "2026-12-15T14:56:19Z",
+      "confidence": 0.65,
+      "extraction_method": "scrapling"
+    },
+    {
+      "source_id": "idolinfohub",
+      "source_name": "Idol Info Hub Events",
+      "source_url": "https://idolinfohub.com/events",
+      "title": "虹星iRiSTELLA不定期公演第三章《星降る宵に、冬の宴》",
+      "starts_at": "2026-12-20T00:00:00+08:00",
+      "ends_at": null,
+      "timezone": "Asia/Taipei",
+      "venue_name": "",
+      "venue_address": "",
+      "city": "",
+      "group_names": [
+        "虹星iRiSTELLA"
+      ],
+      "member_names": [],
+      "ticket_url": "https://idolinfohub.com/events/magic-idol-project-kousei-iristella-vol3-20261220",
+      "detail_url": "https://idolinfohub.com/events/magic-idol-project-kousei-iristella-vol3-20261220",
+      "image_url": null,
+      "raw_text": "虹星iRiSTELLA不定期公演第三章《星降る宵に、冬の宴》 — 2026-12-20",
+      "scraped_at": "2026-12-15T14:56:19Z",
+      "confidence": 0.85,
       "extraction_method": "scrapling"
     },
     {
@@ -170,7 +212,7 @@
       "detail_url": "https://idolinfohub.com/events/floriseed-idol-project-vol6-20261221",
       "image_url": null,
       "raw_text": "綻不絕口vol.6 — 2026-12-21",
-      "scraped_at": "2026-12-14T08:56:25Z",
+      "scraped_at": "2026-12-15T14:56:19Z",
       "confidence": 0.65,
       "extraction_method": "scrapling"
     },
@@ -191,7 +233,7 @@
       "detail_url": "https://idolinfohub.com/events/magic-idol-project-shining-magic-countdown-party-20261231",
       "image_url": null,
       "raw_text": "SHINING MAGIC COUNTDOWN PARTY 2026-27 — 2026-12-31",
-      "scraped_at": "2026-12-14T08:56:25Z",
+      "scraped_at": "2026-12-15T14:56:19Z",
       "confidence": 0.65,
       "extraction_method": "scrapling"
     },
@@ -212,14 +254,14 @@
       "detail_url": "https://idolinfohub.com/events/luvrush-nari-birthday-a-rose-in-ruins-20270121",
       "image_url": null,
       "raw_text": "A ROSE IN RUINS — 2027-01-21",
-      "scraped_at": "2026-12-14T08:56:25Z",
+      "scraped_at": "2026-12-15T14:56:19Z",
       "confidence": 0.65,
       "extraction_method": "scrapling"
     }
   ],
   "coverage": {
-    "events": 10,
-    "with_start_time": 10,
+    "events": 12,
+    "with_start_time": 12,
     "with_venue": 0,
     "with_group_match": 2
   }
