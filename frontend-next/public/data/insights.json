@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-15T14:56:18Z",
-  "market_temperature": 63.1,
-  "market_temperature_v2": 63.1,
-  "active_groups": 116,
+  "generated_at": "2026-12-16T09:09:31Z",
+  "market_temperature": 63.0,
+  "market_temperature_v2": 63.0,
+  "active_groups": 115,
   "formula_version": "v3-seo-discoverability",
   "data_coverage": {
-    "instagram": 0.87,
+    "instagram": 0.88,
     "x": 0.3,
     "threads": 0.0,
     "social_post_dates": 0.25,
@@ -16,25 +16,25 @@
   },
   "weekly_highlights": {
     "top_group": "悪戯ピエロ",
-    "social_king": "梓",
-    "social_focus": "梓",
-    "market_temperature": 63.1
+    "social_king": "Ruka Banana",
+    "social_focus": "Ruka Banana",
+    "market_temperature": 63.0
   },
   "rising_stars": [
     "御雨",
     "天照 バビ",
     "林安晴 ANCHING",
-    "真髄クロエ",
-    "小豆 Azuki"
+    "夢良咲夜眠",
+    "真髄クロエ"
   ],
   "heat_drop": [],
   "top_members": [
+    "Ruka Banana",
     "梓",
     "天乃絵空",
     "霧宮蒼生",
-    "姫路芙羽奈",
     "汐見ねおん",
-    "稲妻莉央",
+    "矢吹幽",
     "劉璦黎 IRENE あいり 유애려",
     "姫野あいる",
     "有栖栗",
