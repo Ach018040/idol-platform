@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T01:20:31Z",
+  "generated_at": "2026-12-17T23:28:13Z",
   "schema_version": "idol-data-quality-v1",
   "summary": {
     "member_total": 500,
@@ -12,10 +12,10 @@
     "facebook": 0.394,
     "twitter": 0.296,
     "threads": 0.0,
-    "photo_url": 0.942,
+    "photo_url": 0.946,
     "group": 0.922,
     "last_social_signal_at": 0.252,
-    "seo_ready_profile": 0.894,
+    "seo_ready_profile": 0.898,
     "missing_core_examples": [
       "結城朋子",
       "燁水 Yomizu",
@@ -24,24 +24,24 @@
       "Mai舞 小喵喵不講舞德",
       "台湾人の永琳",
       "桜音みゆぃ♪",
-      "米粒R ミリア",
       "AMA",
+      "米粒R ミリア",
       "輝月毬可",
       "しか",
+      "aka collection",
       "姫川乃愛",
       "Key a.k.a SOXI",
-      "aka collection",
       "OMOCHIおもち",
       "氧氣みどり",
       "天琴 ドウナ",
-      "工藤朔",
       "花実にこ",
-      "のぞみ",
+      "工藤朔",
       "EMOKO",
       "春芽千紀",
+      "のぞみ",
       "亞寧",
       "桃月夢娜",
-      "齋藤のどか"
+      "優花里"
     ]
   },
   "group_coverage": {
@@ -71,12 +71,12 @@
       "運命*ルーレット",
       "原色⭐︎ふぁんたじー",
       "幻色プリンセス",
-      "魔藥商會\"21-ᴘᴏxxɪᴏɴ",
       "未灯＊ミラクル",
+      "魔藥商會\"21-ᴘᴏxxɪᴏɴ",
       "星願⟢Twinkle Sprinkle⟣",
       "LuvRush",
-      "曖昧な宝石",
       "花びラブ",
+      "曖昧な宝石",
       "無我夢中"
     ]
   },
