@@ -3,14 +3,14 @@ insert into brain_pages (slug, type, title, compiled_truth, timeline_md, tags, f
 values (
   'reports/weekly-market-digest',
   'source',
-  'Weekly Market Digest 2026-12-16T09:09:31Z',
-  'Weekly idol market digest generated on 2026-12-16T09:09:31Z. Top group: 悪戯ピエロ. Top member: Ruka Banana. Market temperature: 63.0. Rising stars: 御雨, 天照 バビ, 林安晴 ANCHING, 夢良咲夜眠, 真髄クロエ. Heat drop watch: none.',
-  '- 2026-12-16T09:09:31Z: weekly market digest generated
+  'Weekly Market Digest 2026-12-17T01:20:31Z',
+  'Weekly idol market digest generated on 2026-12-17T01:20:31Z. Top group: 悪戯ピエロ. Top member: Ruka Banana. Market temperature: 63.0. Rising stars: 六角のえり, かずな, 御雨, 天照 バビ, 林安晴 ANCHING. Heat drop watch: none.',
+  '- 2026-12-17T01:20:31Z: weekly market digest generated
 - Highlight top group: 悪戯ピエロ
 - Highlight top member: Ruka Banana
-- Rising stars: 御雨, 天照 バビ, 林安晴 ANCHING, 夢良咲夜眠, 真髄クロエ',
+- Rising stars: 六角のえり, かずな, 御雨, 天照 バビ, 林安晴 ANCHING',
   array['idol-platform','weekly-digest','ai-insights','secbrain'],
-  '{"generated_at": "2026-12-16T09:09:31Z", "top_group": "悪戯ピエロ", "top_member": "Ruka Banana", "market_temperature": "63.0", "rising_stars": ["御雨", "天照 バビ", "林安晴 ANCHING", "夢良咲夜眠", "真髄クロエ"], "heat_drop": []}'::jsonb
+  '{"generated_at": "2026-12-17T01:20:31Z", "top_group": "悪戯ピエロ", "top_member": "Ruka Banana", "market_temperature": "63.0", "rising_stars": ["六角のえり", "かずな", "御雨", "天照 バビ", "林安晴 ANCHING"], "heat_drop": []}'::jsonb
 )
 on conflict (slug) do update set
   title = excluded.title,
@@ -23,9 +23,9 @@ on conflict (slug) do update set
 insert into brain_timeline_entries (page_slug, entry_date, summary, detail, source)
 values (
   'reports/weekly-market-digest',
-  '2026-12-16T09:09:31Z',
-  'Weekly digest refreshed: 2026-12-16T09:09:31Z',
-  'Weekly idol market digest generated on 2026-12-16T09:09:31Z. Top group: 悪戯ピエロ. Top member: Ruka Banana. Market temperature: 63.0. Rising stars: 御雨, 天照 バビ, 林安晴 ANCHING, 夢良咲夜眠, 真髄クロエ. Heat drop watch: none.',
+  '2026-12-17T01:20:31Z',
+  'Weekly digest refreshed: 2026-12-17T01:20:31Z',
+  'Weekly idol market digest generated on 2026-12-17T01:20:31Z. Top group: 悪戯ピエロ. Top member: Ruka Banana. Market temperature: 63.0. Rising stars: 六角のえり, かずな, 御雨, 天照 バビ, 林安晴 ANCHING. Heat drop watch: none.',
   'pipeline/sync_brain.py'
 )
 on conflict do nothing;
