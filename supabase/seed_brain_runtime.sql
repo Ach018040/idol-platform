@@ -3,14 +3,14 @@ insert into brain_pages (slug, type, title, compiled_truth, timeline_md, tags, f
 values (
   'reports/weekly-market-digest',
   'source',
-  'Weekly Market Digest 2026-12-18T23:27:43Z',
-  'Weekly idol market digest generated on 2026-12-18T23:27:43Z. Top group: 悪戯ピエロ. Top member: 小豆 Azuki. Market temperature: 62.8. Rising stars: 澄罪クア, 夢月夕夜, Chloe, 星野 さかな, 小森結菜. Heat drop watch: none.',
-  '- 2026-12-18T23:27:43Z: weekly market digest generated
+  'Weekly Market Digest 2026-12-19T22:52:19Z',
+  'Weekly idol market digest generated on 2026-12-19T22:52:19Z. Top group: 悪戯ピエロ. Top member: 小豆 Azuki. Market temperature: 62.8. Rising stars: 藤乃瑠花, Eko, 有樹, DeDe, 捏口. Heat drop watch: none.',
+  '- 2026-12-19T22:52:19Z: weekly market digest generated
 - Highlight top group: 悪戯ピエロ
 - Highlight top member: 小豆 Azuki
-- Rising stars: 澄罪クア, 夢月夕夜, Chloe, 星野 さかな, 小森結菜',
+- Rising stars: 藤乃瑠花, Eko, 有樹, DeDe, 捏口',
   array['idol-platform','weekly-digest','ai-insights','secbrain'],
-  '{"generated_at": "2026-12-18T23:27:43Z", "top_group": "悪戯ピエロ", "top_member": "小豆 Azuki", "market_temperature": "62.8", "rising_stars": ["澄罪クア", "夢月夕夜", "Chloe", "星野 さかな", "小森結菜"], "heat_drop": []}'::jsonb
+  '{"generated_at": "2026-12-19T22:52:19Z", "top_group": "悪戯ピエロ", "top_member": "小豆 Azuki", "market_temperature": "62.8", "rising_stars": ["藤乃瑠花", "Eko", "有樹", "DeDe", "捏口"], "heat_drop": []}'::jsonb
 )
 on conflict (slug) do update set
   title = excluded.title,
@@ -23,9 +23,9 @@ on conflict (slug) do update set
 insert into brain_timeline_entries (page_slug, entry_date, summary, detail, source)
 values (
   'reports/weekly-market-digest',
-  '2026-12-18T23:27:43Z',
-  'Weekly digest refreshed: 2026-12-18T23:27:43Z',
-  'Weekly idol market digest generated on 2026-12-18T23:27:43Z. Top group: 悪戯ピエロ. Top member: 小豆 Azuki. Market temperature: 62.8. Rising stars: 澄罪クア, 夢月夕夜, Chloe, 星野 さかな, 小森結菜. Heat drop watch: none.',
+  '2026-12-19T22:52:19Z',
+  'Weekly digest refreshed: 2026-12-19T22:52:19Z',
+  'Weekly idol market digest generated on 2026-12-19T22:52:19Z. Top group: 悪戯ピエロ. Top member: 小豆 Azuki. Market temperature: 62.8. Rising stars: 藤乃瑠花, Eko, 有樹, DeDe, 捏口. Heat drop watch: none.',
   'pipeline/sync_brain.py'
 )
 on conflict do nothing;
