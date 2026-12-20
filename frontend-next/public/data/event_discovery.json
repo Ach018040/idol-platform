@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T22:52:20Z",
+  "generated_at": "2026-12-20T23:12:41Z",
   "schema_version": "event-discovery-v1",
   "events": [
     {
@@ -19,7 +19,7 @@
       "detail_url": "https://idolinfohub.com/events/rs_rescene_project-hoshi-vol9-20261217",
       "image_url": null,
       "raw_text": "月詠繁星 Vol.9 — 2026-12-17",
-      "scraped_at": "2026-12-19T22:52:20Z",
+      "scraped_at": "2026-12-20T23:12:41Z",
       "confidence": 0.65,
       "extraction_method": "scrapling"
     },
@@ -40,7 +40,7 @@
       "detail_url": "https://idolinfohub.com/events/funfull-fun-fare-vol3-20261218",
       "image_url": null,
       "raw_text": "FUN-FARE！Vol.3 — 2026-12-18",
-      "scraped_at": "2026-12-19T22:52:20Z",
+      "scraped_at": "2026-12-20T23:12:41Z",
       "confidence": 0.65,
       "extraction_method": "scrapling"
     },
@@ -61,7 +61,7 @@
       "detail_url": "https://idolinfohub.com/events/magic-idol-project-wasuta-my-life-taiwan-20261219",
       "image_url": null,
       "raw_text": "WORLD TOUR 2026 「WASUTA is my life!!!!」台灣篇 — 2026-12-19",
-      "scraped_at": "2026-12-19T22:52:20Z",
+      "scraped_at": "2026-12-20T23:12:41Z",
       "confidence": 0.65,
       "extraction_method": "scrapling"
     },
@@ -82,7 +82,7 @@
       "detail_url": "https://idolinfohub.com/events/blood-art-sp-taipei-noon-20261219",
       "image_url": null,
       "raw_text": "鶴蘭音樂祭 BlooD&ArT SP 台北篇 — 2026-12-19",
-      "scraped_at": "2026-12-19T22:52:20Z",
+      "scraped_at": "2026-12-20T23:12:41Z",
       "confidence": 0.65,
       "extraction_method": "scrapling"
     },
@@ -103,7 +103,7 @@
       "detail_url": "https://idolinfohub.com/events/funfull-future-cider-asia-tour-chapter3-20261220",
       "image_url": null,
       "raw_text": "フューチャーサイダー 日本・亞洲巡迴【Chapter 3】台灣 — 2026-12-20",
-      "scraped_at": "2026-12-19T22:52:20Z",
+      "scraped_at": "2026-12-20T23:12:41Z",
       "confidence": 0.65,
       "extraction_method": "scrapling"
     },
@@ -124,7 +124,7 @@
       "detail_url": "https://idolinfohub.com/events/mah-20261220",
       "image_url": null,
       "raw_text": "MAH 20261220 NIGHT — 2026-12-20",
-      "scraped_at": "2026-12-19T22:52:20Z",
+      "scraped_at": "2026-12-20T23:12:41Z",
       "confidence": 0.65,
       "extraction_method": "scrapling"
     },
@@ -145,7 +145,7 @@
       "detail_url": "https://idolinfohub.com/events/magic-idol-project-party-vol41-20261220",
       "image_url": null,
       "raw_text": "MAGIC IDOL PARTY VOL.41 SLEEPWEAR SP — 2026-12-20",
-      "scraped_at": "2026-12-19T22:52:20Z",
+      "scraped_at": "2026-12-20T23:12:41Z",
       "confidence": 0.65,
       "extraction_method": "scrapling"
     },
@@ -168,7 +168,7 @@
       "detail_url": "https://idolinfohub.com/events/magic-idol-project-kousei-iristella-vol3-20261220",
       "image_url": null,
       "raw_text": "虹星iRiSTELLA不定期公演第三章《星降る宵に、冬の宴》 — 2026-12-20",
-      "scraped_at": "2026-12-19T22:52:20Z",
+      "scraped_at": "2026-12-20T23:12:41Z",
       "confidence": 0.85,
       "extraction_method": "scrapling"
     },
@@ -189,7 +189,7 @@
       "detail_url": "https://idolinfohub.com/events/floriseed-idol-project-vol6-20261221",
       "image_url": null,
       "raw_text": "綻不絕口vol.6 — 2026-12-21",
-      "scraped_at": "2026-12-19T22:52:20Z",
+      "scraped_at": "2026-12-20T23:12:41Z",
       "confidence": 0.65,
       "extraction_method": "scrapling"
     },
@@ -212,7 +212,7 @@
       "detail_url": "https://idolinfohub.com/events/vezalia-shinkyoku-vol2-20261227",
       "image_url": null,
       "raw_text": "VEZALiA 新曲發表公演 Vol.2 — 2026-12-27",
-      "scraped_at": "2026-12-19T22:52:20Z",
+      "scraped_at": "2026-12-20T23:12:41Z",
       "confidence": 0.85,
       "extraction_method": "scrapling"
     },
@@ -233,7 +233,7 @@
       "detail_url": "https://idolinfohub.com/events/pure-maker-official-yummy-yummy-20261227",
       "image_url": null,
       "raw_text": "Yummy! Yummy! — 2026-12-27",
-      "scraped_at": "2026-12-19T22:52:20Z",
+      "scraped_at": "2026-12-20T23:12:41Z",
       "confidence": 0.65,
       "extraction_method": "scrapling"
     },
@@ -254,7 +254,7 @@
       "detail_url": "https://idolinfohub.com/events/mah-20261227",
       "image_url": null,
       "raw_text": "MAH 20261227 NIGHT — 2026-12-27",
-      "scraped_at": "2026-12-19T22:52:20Z",
+      "scraped_at": "2026-12-20T23:12:41Z",
       "confidence": 0.65,
       "extraction_method": "scrapling"
     },
@@ -275,7 +275,7 @@
       "detail_url": "https://idolinfohub.com/events/magic-idol-project-shining-magic-countdown-party-20261231",
       "image_url": null,
       "raw_text": "SHINING MAGIC COUNTDOWN PARTY 2026-27 — 2026-12-31",
-      "scraped_at": "2026-12-19T22:52:20Z",
+      "scraped_at": "2026-12-20T23:12:41Z",
       "confidence": 0.65,
       "extraction_method": "scrapling"
     },
@@ -296,7 +296,7 @@
       "detail_url": "https://idolinfohub.com/events/luvrush-nari-birthday-a-rose-in-ruins-20270121",
       "image_url": null,
       "raw_text": "A ROSE IN RUINS — 2027-01-21",
-      "scraped_at": "2026-12-19T22:52:20Z",
+      "scraped_at": "2026-12-20T23:12:41Z",
       "confidence": 0.65,
       "extraction_method": "scrapling"
     }
