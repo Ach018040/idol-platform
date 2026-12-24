@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T00:14:54Z",
+  "generated_at": "2026-12-24T00:03:30Z",
   "schema_version": "idol-data-quality-v1",
   "summary": {
     "member_total": 500,
@@ -10,7 +10,7 @@
   "member_coverage": {
     "instagram": 0.878,
     "facebook": 0.394,
-    "twitter": 0.294,
+    "twitter": 0.296,
     "threads": 0.0,
     "photo_url": 0.946,
     "group": 0.922,
@@ -67,9 +67,9 @@
       "xEnomoRph",
       "Nevaris",
       "Immerse",
+      "幻色プリンセス",
       "運命*ルーレット",
       "Karei & ooo",
-      "幻色プリンセス",
       "原色⭐︎ふぁんたじー",
       "未灯＊ミラクル",
       "花びラブ",

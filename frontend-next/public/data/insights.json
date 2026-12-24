@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-23T00:14:54Z",
+  "generated_at": "2026-12-24T00:03:30Z",
   "market_temperature": 62.4,
   "market_temperature_v2": 62.4,
   "active_groups": 116,
   "formula_version": "v3-seo-discoverability",
   "data_coverage": {
     "instagram": 0.88,
-    "x": 0.29,
+    "x": 0.3,
     "threads": 0.0,
     "social_post_dates": 0.25,
     "seo_ready_profiles": 0.86,
@@ -16,8 +16,8 @@
   },
   "weekly_highlights": {
     "top_group": "悪戯ピエロ",
-    "social_king": "小豆 Azuki",
-    "social_focus": "小豆 Azuki",
+    "social_king": "伊波花怜",
+    "social_focus": "伊波花怜",
     "market_temperature": 62.4
   },
   "rising_stars": [
@@ -29,6 +29,7 @@
   ],
   "heat_drop": [],
   "top_members": [
+    "伊波花怜",
     "小豆 Azuki",
     "冥月 Runa",
     "Ruka Banana",
@@ -37,7 +38,6 @@
     "霧宮蒼生",
     "劉璦黎 IRENE あいり 유애려",
     "姫野あいる",
-    "有栖栗",
-    "鬼塚湊"
+    "有栖栗"
   ]
 }
