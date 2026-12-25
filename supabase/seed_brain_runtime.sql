@@ -3,14 +3,14 @@ insert into brain_pages (slug, type, title, compiled_truth, timeline_md, tags, f
 values (
   'reports/weekly-market-digest',
   'source',
-  'Weekly Market Digest 2026-12-24T00:03:30Z',
-  'Weekly idol market digest generated on 2026-12-24T00:03:30Z. Top group: 悪戯ピエロ. Top member: 伊波花怜. Market temperature: 62.4. Rising stars: 藤乃瑠花, Eko, 有樹, DeDe, 捏口. Heat drop watch: none.',
-  '- 2026-12-24T00:03:30Z: weekly market digest generated
+  'Weekly Market Digest 2026-12-24T23:59:50Z',
+  'Weekly idol market digest generated on 2026-12-24T23:59:50Z. Top group: 悪戯ピエロ. Top member: 伊波花怜. Market temperature: 62.3. Rising stars: Eko, まめ, 有樹, DeDe, 捏口. Heat drop watch: none.',
+  '- 2026-12-24T23:59:50Z: weekly market digest generated
 - Highlight top group: 悪戯ピエロ
 - Highlight top member: 伊波花怜
-- Rising stars: 藤乃瑠花, Eko, 有樹, DeDe, 捏口',
+- Rising stars: Eko, まめ, 有樹, DeDe, 捏口',
   array['idol-platform','weekly-digest','ai-insights','secbrain'],
-  '{"generated_at": "2026-12-24T00:03:30Z", "top_group": "悪戯ピエロ", "top_member": "伊波花怜", "market_temperature": "62.4", "rising_stars": ["藤乃瑠花", "Eko", "有樹", "DeDe", "捏口"], "heat_drop": []}'::jsonb
+  '{"generated_at": "2026-12-24T23:59:50Z", "top_group": "悪戯ピエロ", "top_member": "伊波花怜", "market_temperature": "62.3", "rising_stars": ["Eko", "まめ", "有樹", "DeDe", "捏口"], "heat_drop": []}'::jsonb
 )
 on conflict (slug) do update set
   title = excluded.title,
@@ -23,9 +23,9 @@ on conflict (slug) do update set
 insert into brain_timeline_entries (page_slug, entry_date, summary, detail, source)
 values (
   'reports/weekly-market-digest',
-  '2026-12-24T00:03:30Z',
-  'Weekly digest refreshed: 2026-12-24T00:03:30Z',
-  'Weekly idol market digest generated on 2026-12-24T00:03:30Z. Top group: 悪戯ピエロ. Top member: 伊波花怜. Market temperature: 62.4. Rising stars: 藤乃瑠花, Eko, 有樹, DeDe, 捏口. Heat drop watch: none.',
+  '2026-12-24T23:59:50Z',
+  'Weekly digest refreshed: 2026-12-24T23:59:50Z',
+  'Weekly idol market digest generated on 2026-12-24T23:59:50Z. Top group: 悪戯ピエロ. Top member: 伊波花怜. Market temperature: 62.3. Rising stars: Eko, まめ, 有樹, DeDe, 捏口. Heat drop watch: none.',
   'pipeline/sync_brain.py'
 )
 on conflict do nothing;

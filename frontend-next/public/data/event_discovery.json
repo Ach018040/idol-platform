@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T00:03:31Z",
+  "generated_at": "2026-12-24T23:59:51Z",
   "schema_version": "event-discovery-v1",
   "events": [
     {
@@ -19,7 +19,7 @@
       "detail_url": "https://idolinfohub.com/events/jacks-studio-moe-sp-christmas-20261225",
       "image_url": null,
       "raw_text": "萌次元 SP 聖誕節 — 2026-12-25",
-      "scraped_at": "2026-12-24T00:03:31Z",
+      "scraped_at": "2026-12-24T23:59:51Z",
       "confidence": 0.65,
       "extraction_method": "scrapling"
     },
@@ -40,7 +40,7 @@
       "detail_url": "https://idolinfohub.com/events/magic-idol-project-party-vol42-20261225",
       "image_url": null,
       "raw_text": "MAGIC IDOL PARTY VOL.42 Xmas SP — 2026-12-25",
-      "scraped_at": "2026-12-24T00:03:31Z",
+      "scraped_at": "2026-12-24T23:59:51Z",
       "confidence": 0.65,
       "extraction_method": "scrapling"
     },
@@ -61,7 +61,7 @@
       "detail_url": "https://idolinfohub.com/events/shining-star-project-madoka-birth-day-20261226",
       "image_url": null,
       "raw_text": "七瀬円香生誕祭2026「魔法少女の幸福論」 — 2026-12-26",
-      "scraped_at": "2026-12-24T00:03:31Z",
+      "scraped_at": "2026-12-24T23:59:51Z",
       "confidence": 0.65,
       "extraction_method": "scrapling"
     },
@@ -84,7 +84,7 @@
       "detail_url": "https://idolinfohub.com/events/vezalia-shinkyoku-vol2-20261227",
       "image_url": null,
       "raw_text": "VEZALiA 新曲發表公演 Vol.2 — 2026-12-27",
-      "scraped_at": "2026-12-24T00:03:31Z",
+      "scraped_at": "2026-12-24T23:59:51Z",
       "confidence": 0.85,
       "extraction_method": "scrapling"
     },
@@ -105,7 +105,7 @@
       "detail_url": "https://idolinfohub.com/events/pure-maker-official-yummy-yummy-20261227",
       "image_url": null,
       "raw_text": "Yummy! Yummy! — 2026-12-27",
-      "scraped_at": "2026-12-24T00:03:31Z",
+      "scraped_at": "2026-12-24T23:59:51Z",
       "confidence": 0.65,
       "extraction_method": "scrapling"
     },
@@ -126,7 +126,7 @@
       "detail_url": "https://idolinfohub.com/events/mah-20261227",
       "image_url": null,
       "raw_text": "MAH 20261227 NIGHT — 2026-12-27",
-      "scraped_at": "2026-12-24T00:03:31Z",
+      "scraped_at": "2026-12-24T23:59:51Z",
       "confidence": 0.65,
       "extraction_method": "scrapling"
     },
@@ -147,7 +147,7 @@
       "detail_url": "https://idolinfohub.com/events/magic-idol-project-shining-magic-countdown-party-20261231",
       "image_url": null,
       "raw_text": "SHINING MAGIC COUNTDOWN PARTY 2026-27 — 2026-12-31",
-      "scraped_at": "2026-12-24T00:03:31Z",
+      "scraped_at": "2026-12-24T23:59:51Z",
       "confidence": 0.65,
       "extraction_method": "scrapling"
     },
@@ -168,7 +168,7 @@
       "detail_url": "https://idolinfohub.com/events/luvrush-nari-birthday-a-rose-in-ruins-20270121",
       "image_url": null,
       "raw_text": "A ROSE IN RUINS — 2027-01-21",
-      "scraped_at": "2026-12-24T00:03:31Z",
+      "scraped_at": "2026-12-24T23:59:51Z",
       "confidence": 0.65,
       "extraction_method": "scrapling"
     }

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T00:03:30Z",
-  "market_temperature": 62.4,
-  "market_temperature_v2": 62.4,
+  "generated_at": "2026-12-24T23:59:50Z",
+  "market_temperature": 62.3,
+  "market_temperature_v2": 62.3,
   "active_groups": 116,
   "formula_version": "v3-seo-discoverability",
   "data_coverage": {
@@ -18,11 +18,11 @@
     "top_group": "悪戯ピエロ",
     "social_king": "伊波花怜",
     "social_focus": "伊波花怜",
-    "market_temperature": 62.4
+    "market_temperature": 62.3
   },
   "rising_stars": [
-    "藤乃瑠花",
     "Eko",
+    "まめ",
     "有樹",
     "DeDe",
     "捏口"
